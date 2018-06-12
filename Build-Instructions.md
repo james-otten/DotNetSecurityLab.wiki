@@ -8,5 +8,6 @@
 ## Build Instructions
 - Open solution
 - Restore NuGet packages
+- Set `DotNetSecurityLabWeb` as startup project
 - Build
 - Debug
